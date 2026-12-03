@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Deep night navy canvas -->
+    <path
+        android:fillColor="#070D19"
+        android:pathData="M0,0h108v108h-108z" />
+
+    <!-- Subtle dawn horizon glow circles -->
+    <path
+        android:fillColor="#0E1A30"
+        android:pathData="M54,104m-62,0a62,62 0,1 1,124 0a62,62 0,1 1,-124 0" />
+    <path
+        android:fillColor="#162747"
+        android:pathData="M54,96m-42,0a42,42 0,1 1,84 0a42,42 0,1 1,-84 0" />
+    <path
+        android:fillColor="#243554"
+        android:pathData="M54,84m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0" />
+
+    <!-- Subtle dawn stars -->
+    <path
+        android:fillColor="#FFD27D"
+        android:fillAlpha="0.6"
+        android:pathData="M24,28a1.5,1.5 0 1,1 3,0a1.5,1.5 0 1,1 -3,0z" />
+    <path
+        android:fillColor="#FFD27D"
+        android:fillAlpha="0.5"
+        android:pathData="M82,24a1.2,1.2 0 1,1 2.4,0a1.2,1.2 0 1,1 -2.4,0z" />
+    <path
+        android:fillColor="#FFD27D"
+        android:fillAlpha="0.45"
+        android:pathData="M78,40a1,1 0 1,1 2,0a1,1 0 1,1 -2,0z" />
+</vector>

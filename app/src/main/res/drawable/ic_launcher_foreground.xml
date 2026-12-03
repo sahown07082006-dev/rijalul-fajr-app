@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Golden crescent moon in upper left -->
+    <path
+        android:fillColor="#F5B041"
+        android:pathData="M43,31c-6.2,1.5 -10.8,7.1 -10.8,13.7c0,7.8 6.3,14.1 14.1,14.1c4.5,0 8.5,-2.1 11.1,-5.4c-1.5,0.5 -3.1,0.8 -4.8,0.8c-7.4,0 -13.4,-6 -13.4,-13.4C39.2,37 40.7,33.6 43,31z" />
+
+    <!-- Stylized dawn sun / glowing lantern dome -->
+    <path
+        android:fillColor="#FFD27D"
+        android:pathData="M54,44c-9.5,0 -17.2,7.7 -17.2,17.2v2.8h34.4v-2.8C71.2,51.7 63.5,44 54,44z" />
+
+    <!-- Warm amber inner core -->
+    <path
+        android:fillColor="#F5B041"
+        android:pathData="M54,49.5c-6.2,0 -11.2,5 -11.2,11.2V64h22.4v-3.3C65.2,54.5 60.2,49.5 54,49.5z" />
+
+    <!-- Horizon & mosque minaret base lines -->
+    <path
+        android:fillColor="#F5B041"
+        android:pathData="M28,67.5h52v3.8H28z" />
+    <path
+        android:fillColor="#FFD27D"
+        android:pathData="M34,74.5h40v3H34z" />
+
+    <!-- Dawn rays -->
+    <path
+        android:fillColor="#FFD27D"
+        android:pathData="M52.5,33h3v7h-3z" />
+    <path
+        android:fillColor="#FFD27D"
+        android:pathData="M65.8,37.8l2.2,2.1l-4.6,4.6l-2.1,-2.1z" />
+    <path
+        android:fillColor="#FFD27D"
+        android:pathData="M73.5,48.5l1.1,2.8l-6.2,2.3l-1.1,-2.8z" />
+</vector>

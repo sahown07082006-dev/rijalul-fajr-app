@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">রিজালুল ফজর</string>
+    <string name="notification_channel_name">ফজর অ্যালার্ম</string>
+    <string name="notification_channel_desc">প্রতিদিন ফজরের নামাজের জন্য জাগিয়ে তোলার রিমাইন্ডার</string>
+</resources>
